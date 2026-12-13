@@ -1,0 +1,48 @@
+{
+  "id": "order_1797202223669211",
+  "storageOwner": "09000000000",
+  "orderCode": "GB-20261214-022023-000211",
+  "customerPhone": "09000000000",
+  "customerName": "مدیر",
+  "products": [
+    {
+      "category": "white_bangle",
+      "serviceColor": "",
+      "serviceCut": false,
+      "serviceStone": false,
+      "productId": "1792209964990",
+      "title": "ARIANA",
+      "code": "458",
+      "wagePercent": "",
+      "totalYellow": 0,
+      "totalWhite": 25,
+      "totalQuantity": 25,
+      "details": [
+        "النگو زنانه سایز 2: 25 سفید"
+      ],
+      "sizeItems": [
+        {
+          "key": "women_2",
+          "group": "زنانه",
+          "size": 2,
+          "label": "النگو زنانه سایز 2",
+          "yellowQty": 0,
+          "whiteQty": 25,
+          "totalQuantity": 25
+        }
+      ],
+      "addedAt": 1797201218906
+    }
+  ],
+  "productCount": 1,
+  "totalQuantity": 25,
+  "totalYellow": 0,
+  "totalWhite": 25,
+  "createdAt": "2026-12-14T02:20:23.669211",
+  "date": "2026/12/14 - 02:20",
+  "timestamp": 1797202223669,
+  "status": "در انتظار مشاهده",
+  "seen": false,
+  "seenAt": null,
+  "confirmationCode": null
+}
